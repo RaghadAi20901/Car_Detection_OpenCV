@@ -38,17 +38,15 @@ The main objective of this project is to:
 
 ## Demo
 
+## Demo
+
 ### Input Video
 
-```
-car.mp4
-```
+[car.mp4](cars.mp4)
 
 ### Output Video
 
-```
-output.mp4
-```
+[output.mp4](output.mp4)
 
 The output video contains detected cars highlighted with bounding boxes.
 
